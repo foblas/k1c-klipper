@@ -159,8 +159,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Gear_set_26032026_PETG_17m58s.gcode\",\"job_id\":\"000155\",\"object_height\":9.8,\"start_time\":1796042734.636904}",
-        "outlines": "{\"filename\":\"Gear_set_26032026_PETG_17m58s.gcode\",\"objects\":[]}"
+        "last_occupied": "",
+        "outlines": "{\"filename\":\"pressure_advance_test_PETG_7m24s.gcode\",\"objects\":[]}"
       },
       "belt_tension": {
         "layout": 2
