@@ -146,8 +146,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Gear_set_26032026_PETG_36m17s.gcode\",\"job_id\":\"000154\",\"object_height\":29.0,\"start_time\":1796039712.7863138}",
-        "outlines": "{\"filename\":\"Gear_set_26032026_PETG_36m17s.gcode\",\"objects\":[]}"
+        "last_occupied": "",
+        "outlines": "{\"filename\":\"Gear_set_26032026_PETG_17m58s.gcode\",\"objects\":[]}"
       },
       "belt_tension": {
         "layout": 2
