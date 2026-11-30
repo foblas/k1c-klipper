@@ -250,7 +250,7 @@
             "temperature_sensor mcu_temp",
             "temperature_sensor chamber_temp"
           ],
-          "timestamp": "2026-11-30T13:11:11Z"
+          "timestamp": "2026-11-30T13:12:01Z"
         },
         "optional": []
       },
